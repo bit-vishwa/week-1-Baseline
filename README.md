@@ -2,11 +2,11 @@
 Created a GitHub repository to record Week 1 baseline results.
 # Week 1 Baseline
 
-**Name:** Vishwa B
-**Register Number:**7376252AL244
-**Department:** AIML
-**Official task period:** 21.12.2026 to 26.12.2026
-**Date I did the work:** 27.12.2026
+Name: Vishwa B
+Register Number:7376252AL244
+Department: AIML
+Official task period: 21.12.2026 to 26.12.2026
+Date I did the work: 27.12.2026
 
 ## Challenges
 - NVIDIA (AI & Data Intelligence)
